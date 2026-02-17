@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid #999;
+    padding: 20px 15px;
+    width: 280px;
+}
+
+legend {
+    font-size: 0.9em;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 3px;
+    font-size: 0.9em;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #999;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    width: 100%;
+    padding: 6px;
+    background-color: #b0d0e0;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+.bloc {
+    float: left;
+    margin-right: 30px;
+}
+
+
+table {
+    width: 300px;
+    margin-bottom: 10px;
+}
+table,tr,th,td,caption {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th,caption {
+    background: lightblue;
+    padding: 10px;
+}
+td {
+    padding: 10px;
+}
+
+
